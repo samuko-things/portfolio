@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Samuel Obiagba (samuko-things) Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top Navigation Header -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="nav-brand">
+        <span class="icon-square"></span>
+        <span class="brand-title">samuko-things</span>
+      </div>
+
+      <!-- Mobile Hamburger Toggle Button -->
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Navigation">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+
+      <!-- Navigation Links Menu -->
+      <nav class="nav-links" id="nav-links">
+        <a href="#home" class="nav-item">Home</a>
+        <a href="#projects" class="nav-item">Projects</a>
+        <a href="#publications" class="nav-item">Publications</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- About Me Section -->
+    <section class="section" id="home">
+      <div class="card about-card">
+        <div class="about-portrait-wrapper">
+          <img src="./assets/samuko-pics.png" alt="Profile Portrait" class="about-portrait" />
+        </div>
+        <div class="about-content">
+          <h1 class="about-name">Samuel Obiagba</h1>
+          <h4 class="about-nickname">[samuko-things | robocre8]</h4>
+          <p class="about-subtitle">Robotics Engineer | Researcher | Instructor</p>
+          <p class="about-bio">
+            Robotics engineer and researcher focused on autonomous mobile navigation, any-angle path planning, and edge computer vision. At RoboCre8, I architect open-source robotic platforms (MoboBot) and cross-platform SDKs (ROS 2, Python, C++, Arduino) that abstract complex PID motor control and IMU sensor fusion into plug-and-play developer tools. Alongside R&D, I teach robotics and ROS 2 through school curricula, technical workshops, and conferences, empowering the next generation of builders.
+          </p>
+          
+          <!-- Social Media Pills -->
+          <div class="social-links">
+            <a href="https://github.com/samuko-things" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <svg class="social-icon" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/samuel-obiagba" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <svg class="social-icon" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+              LinkedIn
+            </a>
+            <!-- <a href="https://scholar.google.com" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <svg class="social-icon" viewBox="0 0 24 24"><path d="M12 24a7 7 0 1 1 0-14 7 7 0 0 1 0 14zm0-24L0 9.5l4.838 3.94A8 8 0 0 1 12 11a8 8 0 0 1 7.162 2.44L24 9.5 12 0z"/></svg>
+              Google Scholar
+            </a>
+            <a href="https://orcid.org" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <svg class="social-icon" viewBox="0 0 24 24"><path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947s-.422.947-.947.947a.95.95 0 0 1-.947-.947c0-.525.422-.947.947-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.016-5.325 5.016h-3.919V7.416zm1.444 1.303v7.434h2.238c2.438 0 3.881-1.528 3.881-3.719 0-2.016-1.338-3.715-3.838-3.715h-2.281z"/></svg>
+              ORCID
+            </a> -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Project Section (Single Unified Card) -->
+    <section class="section">
+      <h2 class="section-title">FEATURED PROJECT</h2>
+      <div class="card featured-card">
+        <div class="featured-media">
+          <img src="./assets/mobobot-driving-clip.gif" alt="image">
+          <!-- <div class="media-caption">Robot Arm Simulation Demo</div> -->
+        </div>
+        <div class="featured-info">
+          <h3 class="card-title">MoboBot (The Nigerain TurtleBot)</h3>
+          <p class="card-desc">
+            a ROS2-powered educational mobile robot designed to make autonomous robotics accessible to students, makers, and engineers. Built on Raspberry Pi and Arduino hardware with full Gazebo simulation support, it provides a hands-on platform for mastering SLAM, Nav2 autonomous navigation, sensor fusion, and computer vision in both virtual and real-world environments.
+          </p>
+          <div class="featured-actions">
+            <a href="https://github.com/robocre8/mobo_bot" target="_blank" class="btn btn-blue">View on GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="talk-featured-card">
+        <!-- Left: Stage / Slide Screenshot -->
+        <div class="talk-thumbnail">
+          <img src="assets/roscon-presentation.png" alt="Samuel Obiagba presenting MoboBot at ROSCon 2025 Singapore" />
+          <span class="event-badge">ROSCon 2025 &middot; Singapore</span>
+        </div>
+
+        <!-- Right: Talk Details & Links -->
+        <div class="talk-content">
+          <h4>MoboBot Presentation At ROSCon2025</h4>
+          <div class="talk-meta">LIGHTNING TALK &bull; OPEN ROBOTICS</div>
+          <p>
+            Presented at <strong>ROSCon 2025 in Singapore</strong> on how <strong>MoboBot</strong> lowers the barrier to hands-on robotics education, SLAM, and autonomous navigation across Nigeria, Africa, and beyond.
+          </p>
+
+          <div class="talk-tags">
+            <span>[ROSCon2025]</span>
+            <span>[MoboBot]</span>
+            <span>[ROS2]</span>
+            <span>[Robotics-Education]</span>
+          </div>
+
+          <div class="talk-actions">
+            <a href="https://vimeo.com/showcase/11987695?video=1136163574#t=15m20s" target="_blank" class="btn-primary">
+              &#9654; Watch Talk
+            </a>
+            <a href="https://lnkd.in/p/eZBi92Gi" target="_blank" class="btn-outline">
+              Read LinkedIn &#8599;
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recent Projects Grid Section -->
+    <section class="section" id="projects">
+      <h2 class="section-title">SOME GENERAL PROJECTS</h2>
+      <div class="projects-grid">
+
+        <div class="card project-card">
+          <div class="card-media media-app">
+            <img src="./assets/epmc.gif" alt="image">
+          </div>
+          <div class="card-content">
+            <h3 class="card-title">Easy PID Motor Controller (EPMC)</h3>
+            <p class="card-desc">
+              a closed-loop DC motor control module that replaces complex, open-loop PWM tuning with direct angular speed commands in rad/sec. Combining dedicated microcontroller firmware, a cross-platform GUI tuning tool, and native libraries for ROS2, Arduino, Python, and C++, it abstracts away low-level PID math and signal filtering so builders can focus on higher-level robotics development.
+            </p>
+            <div class="tags">
+              <span class="tag">[Precise Speed Control]</span>
+              <span class="tag">[ROS2]</span>
+              <span class="tag">[Arduino]</span>
+            </div>
+            <a href="https://robocre8.gitbook.io/robocre8/documentations/epmc-documentation" class="btn btn-blue">Learn more</a>
+          </div>
+        </div>
+
+        <div class="card project-card">
+          <div class="card-media media-app">
+            <img src="./assets/eimu.gif" alt="image">
+          </div>
+          <div class="card-content">
+            <h3 class="card-title">Easy Inertia Measurement Unit (EIMU)</h3>
+            <p class="card-desc">
+              a plug-and-play, 9-axis Inertial Measurement Unit module that delivers pre-filtered orientation data directly in your target coordinate frame. Combining onboard microcontroller processing, a desktop GUI for sensor calibration and Madgwick filter tuning, and native libraries for ROS2, Arduino, Python, and C++, it eliminates the complex math typically required for IMU integration.
+            </p>
+            <div class="tags">
+              <span class="tag">[Precise Orientation]</span>
+              <span class="tag">[ROS2]</span>
+              <span class="tag">[Arduino]</span>
+            </div>
+            <a href="https://robocre8.gitbook.io/robocre8/documentations/eimu-documentation" target="_blank" class="btn btn-blue">Learn More</a>
+          </div>
+        </div>
+
+        <div class="card project-card">
+          <div class="card-media media-app">
+            <img src="./assets/delivery-robot.gif" alt="image">
+          </div>
+          <div class="card-content">
+            <h3 class="card-title">Autonomous Mobile Delivery Robot</h3>
+            <p class="card-desc">
+              a ROS powered indoor delivery prototype developed during a university research assistantship at the Federal University Oye-Ekiti (FUOYE), Nigeria. Combining graph-based Dijkstra path planning, line-following path tracking, and distributed PC-to-Raspberry Pi communication, the system autonomously navigates between mapped waypoints to execute point-to-point delivery tasks.
+            </p>
+            <div class="tags">
+              <span class="tag">[Navigation]</span>
+              <span class="tag">[ROS]</span>
+              <span class="tag">[Arduino]</span>
+            </div>
+            <a href="https://www.linkedin.com/feed/update/urn:li:activity:7154959385675325440/" target="_blank" class="btn btn-blue">Learn More</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ROS2 Projects Grid Section -->
+    <section class="section" id="projects">
+      <h2 class="section-title">SOME ROS2 PROJECTS</h2>
+      <div class="projects-grid">
+
+        <div class="card project-card">
+          <!-- <div class="card-media media-video">
+            <button class="play-btn" aria-label="Play Video">▶</button>
+          </div> -->
+          <div class="card-media media-app">
+            <img src="./assets/ros2-easynav-lazytheta.gif" alt="image">
+          </div>
+          <div class="card-content">
+            <h3 class="card-title">Lazy Theta Planner Plugin</h3>
+            <p class="card-desc">
+              a global path planner plugin implementing Lazy Theta* for fast, cost-aware, any-angle mobile robot path planning built in C++ for the ROS 2 EasyNav navigation framework. It eliminates the jagged, grid-aligned staircases of standard A*, generating smoother, more direct trajectories with significantly fewer directional changes and low computational overhead.
+            </p>
+            <div class="tags">
+              <span class="tag">[ROS2]</span>
+              <span class="tag">[Path-Planning]</span>
+              <span class="tag">[EasyNav]</span>
+              <span class="tag">[Nav2]</span>
+            </div>
+            <a href="https://github.com/samuko-things/easynav_lazy_theta_planner" class="btn btn-blue">Learn More</a>
+          </div>
+        </div>
+
+        <div class="card project-card">
+          <div class="card-media media-app">
+            <img src="./assets/epmc-ros2-plugin.gif" alt="image">
+          </div>
+          <div class="card-content">
+            <h3 class="card-title">EPMC ROS2 HW Interface</h3>
+            <p class="card-desc">
+              a C++ ros2_control plugin that bridges the Easy PID Motor Controller (EPMC) hardware module with the standard ROS 2 control ecosystem. It enables mobile robots running on a Raspberry Pi or PC to send velocity commands and read real-time wheel encoder telemetry directly through URDF/Xacro configurations over USB serial.
+            </p>
+            <div class="tags">
+              <span class="tag">[ROS2]</span>
+              <span class="tag">[Motor-Control]</span>
+              <span class="tag">[ros2-control]</span>
+            </div>
+            <a href="https://github.com/robocre8/epmc_hardware_interface" target="_blank" class="btn btn-blue">Learn More</a>
+          </div>
+        </div>
+
+        <div class="card project-card">
+          <div class="card-media media-app">
+            <img src="./assets/arrow-key-teleop.jpeg" alt="image">
+          </div>
+          <div class="card-content">
+            <h3 class="card-title">Arrow Key Teleop Drive</h3>
+            <p class="card-desc">
+              a lightweight Python ROS 2 teleoperation package that enables intuitive, game-style manual robot control using standard keyboard arrow keys. Built with pynput for responsive multi-key detection, even when the terminal window is out of focus. It supports both differential and holonomic drive bases while publishing configurable Twist or TwistStamped velocity commands.
+            </p>
+            <div class="tags">
+              <span class="tag">[ROS2]</span>
+              <span class="tag">[teleop]</span>
+              <span class="tag">[python-pynput]</span>
+            </div>
+            <a href="https://github.com/samuko-things/arrow_key_teleop_drive" target="_blank" class="btn btn-blue">Learn More</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">VIEW MORE PROJECTS</h3>
+      <div class="github-banner">
+        <div class="banner-text">
+          <h4>Explore More Open-Source Robotics Code</h4>
+          <p>Browse additional ROS 2 packages, firmware libraries, and simulation tools on GitHub.</p>
+        </div>
+        <div class="banner-actions">
+          <a href="https://github.com/samuko-things" target="_blank" class="btn-outline">
+            GitHub &middot; samuko-things ↗
+          </a>
+          <a href="https://github.com/robocre8" target="_blank" class="btn-primary">
+            GitHub &middot; robocre8 ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Publications Section -->
+    <section class="section" id="publications">
+      <h2 class="section-title">PUBLICATIONS</h2>
+      <div class="card publications-card">
+
+        <div class="pub-item">
+          <h3 class="pub-title">Easy PID Motor Controller (EPMC): A Cost-Effective Closed-Loop Pid Motor Controller with Integrated Encoder Processing and ROS2 Support for Mobile Robotics</h3>
+          <p class="pub-authors">Samuel Obiagba | Samuel Oyefusi | Oluwaseun O. Martins | Peter Onu | Anup Pradhan</p>
+          <p class="pub-venue">[2026] IEEE International Conference on Mechanical and Intelligent Manufacturing Technologies (ICMIMT)</p>
+          <div class="pub-links">
+            <a href="https://ieeexplore.ieee.org/document/11642898" target="_blank" class="link-btn">[View Paper]</a>
+          </div>
+        </div>
+
+        <div class="pub-item">
+          <h3 class="pub-title">Easy Inertial Measurement Unit (EIMU): A Cost-Effective IMU Solution for Real-Time Orientation and Acceleration Estimation in Robotic State Estimation and ROS2 System</h3>
+          <p class="pub-authors">Samuel Obiagba | Samuel Oyefusi | Peter Onu | Anup Pradhan</p>
+          <p class="pub-venue">[2026] IEEE International Conference on Mechanical and Intelligent Manufacturing Technologies (ICMIMT)</p>
+          <div class="pub-links">
+            <a href="https://ieeexplore.ieee.org/document/11642885" target="_blank" class="link-btn">[View Paper]</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CV Section (Target placeholder for nav link) -->
+    <section class="section" id="cv"></section>
+
+  </main>
+
+  <footer class="footer">
+    <a href="#contact" class="footer-link">Contact</a>
+    <p class="copyright">Copyright © 2026 All rights reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
